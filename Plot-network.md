@@ -10,4 +10,4 @@ Make network **max.dist** is an arbitrary threshold applied to dissimilarity mat
 Save ploNet with a higher dpi
 
 `ggsave("microbiome_network30to20",device = svg, plot = ploNet, dpi = "retina",
-       width = 30, height = 20, units = "cm", path = "Seqs/FoN011/NetworkPorcineMicrobiome/")`
+       width = 30, height = 20, units = "cm", path = "path")`
