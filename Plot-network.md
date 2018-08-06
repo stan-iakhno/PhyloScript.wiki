@@ -2,7 +2,7 @@
 
 `ig <- make_network(ps, max.dist=0.60, distance = "bray")`
 
-`ploNet<- plot_network(ig, ps, color="diet", 
+`ploNet <- plot_network(ig, ps, color="diet", 
               shape="day",
               line_alpha = 0.15,
               line_weight=0.8, 
