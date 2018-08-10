@@ -1,1 +1,1 @@
-### Browsing through the list of contents on the right side will access R scripts used for analysis of microbiome data of fon011a
+### Browsing through the list of contents ("pages") on the right side will access R scripts used for analysis of microbiome data of fon011a
