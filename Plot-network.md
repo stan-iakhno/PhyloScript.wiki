@@ -11,5 +11,5 @@
 
 ### Save ploNet with a higher dpi
 
-`ggsave("microbiome_network30to20",device = svg, plot = ploNet, dpi = "retina",
+`ggsave("microbiome_network30to20",device = "svg", plot = ploNet, dpi = "retina",
        width = 30, height = 20, units = "cm", path = "path")`
