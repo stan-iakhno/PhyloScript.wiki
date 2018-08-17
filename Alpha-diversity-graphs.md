@@ -29,14 +29,19 @@ ps
 `ggplot.col.alph.shan <- ggplot(data = diver.il, aes(x=day, y=Observed, fill=diet)) + geom_boxplot() `
 
 ### Add font adjustments
-
-`pl <-ggplot.col.alph.shan + ggtitle("Ileum") + `
-                                `theme(plot.title = element_text(size = 24, hjust =0.5)) +`
-                                `theme(axis.title.x = element_text(size = 18)) +`
+`pl <-ggplot.col.alph.shan + ggtitle("Observed") + `
+  `theme(plot.title = element_text(size = 24, hjust =0.5)) +`
+  `theme(axis.title.x = element_text(size = 18)) +`
   `theme(axis.title.y = element_text(size = 18, face="bold")) +`
-  `theme(axis.text.x = element_text(face="bold", color="#993333", size=16),axis.text.y = element_text(face="bold", color="#993333", size=16)) +`
-  `theme(legend.title = element_text(colour="black", size=18, face="bold", hjust = 0.5))+`
-  `theme(legend.text = element_text(colour="black", size=18))`
+  `theme(axis.text.x = element_text(face="bold", color="#993333", `
+                                   `size=16),`
+        `axis.text.y = element_text(face="bold", color="#993333", `
+                                   `size=16)) +`
+  `theme(legend.title = element_text(colour="black", size=18, `
+                                    `face="bold", hjust = 0.5))+`
+  `theme(legend.text = element_text(colour="black", size=18)) + `
+  `facet_wrap(~organ) +`
+  `theme(axis.title.y = element_blank())`
 
 ### Sanity check
 
