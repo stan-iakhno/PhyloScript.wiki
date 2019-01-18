@@ -52,3 +52,6 @@ ps
 `ggsave("name.png",device = "png", plot = pl, dpi = "retina", width = 15, height = 25, units = "cm")`
 
 
+
+**Optionally, change box colours**
+`+ scale_fill_manual( values = c("#fdb462", "#bebada"))`
